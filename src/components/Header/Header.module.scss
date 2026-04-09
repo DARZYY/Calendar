@@ -1,0 +1,42 @@
+.wrapper {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    align-items: center;
+    width: 100vw;
+    background-color: #2557df;
+    color: #fff;
+
+ .logoBar {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 500;
+ 
+    & .icon {
+        margin-right: 2px;
+    }
+
+}
+
+    }
+    .navBar {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+
+        .link, .active {
+            text-decoration: none;
+            color: #fff;
+            font-size: 1.2rem;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 0.2rem;
+        }
+        .active{
+            border-bottom: 2px solid white;
+        }
+    }

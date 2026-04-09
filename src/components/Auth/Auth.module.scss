@@ -1,0 +1,33 @@
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 80vh;
+
+    & form {
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+        min-width: 300px;
+
+        & label {
+            font-size: 1.7rem;
+            font-weight: 600;
+        }
+        &  input {
+            padding: 0.5rem;
+            border: 1px solid black;
+            border-radius: 4px;
+        }
+
+        & button {
+            padding: 0.5rem;
+            border: 1px solid #fff;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        
+    }
+
+}
